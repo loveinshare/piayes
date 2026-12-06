@@ -1,0 +1,56 @@
+{
+  "system": "gen",
+  "version": "4.3.1",
+  "installedAt": "2026-11-18T02:02:16+08:00",
+  "source": "D:\\code\\piano-follow\\.gen\\skills",
+  "skills": [
+    {
+      "name": "analyze",
+      "mode": "copy"
+    },
+    {
+      "name": "arch-sync",
+      "mode": "copy"
+    },
+    {
+      "name": "continuation-planner",
+      "mode": "copy"
+    },
+    {
+      "name": "decision-page",
+      "mode": "copy"
+    },
+    {
+      "name": "gen-init",
+      "mode": "copy"
+    },
+    {
+      "name": "implement",
+      "mode": "copy"
+    },
+    {
+      "name": "key-guard",
+      "mode": "copy"
+    },
+    {
+      "name": "periodic-report",
+      "mode": "copy"
+    },
+    {
+      "name": "plan",
+      "mode": "copy"
+    },
+    {
+      "name": "repair",
+      "mode": "copy"
+    },
+    {
+      "name": "test-ledger",
+      "mode": "copy"
+    },
+    {
+      "name": "validate",
+      "mode": "copy"
+    }
+  ]
+}
